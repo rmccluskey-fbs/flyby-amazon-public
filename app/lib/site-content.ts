@@ -94,15 +94,6 @@ export const toolkit = {
         "The Complete Toolkit adds validation, launch math, pricing, sales tools and the master guide.",
     },
     {
-      name: "Master Guide Only",
-      price: "$97.00",
-      description:
-        "The flagship guide for understanding the full drone exterior cleaning business model.",
-      ctaLabel: "Choose Master Guide",
-      upsell:
-        "The Complete Toolkit includes the guide plus every workbook, calculator, template and field tool.",
-    },
-    {
       name: "Complete Business Toolkit",
       price: "$297.00",
       description:
